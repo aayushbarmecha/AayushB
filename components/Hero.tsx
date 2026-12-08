@@ -19,7 +19,7 @@ export default function Hero() {
           <h1 className="mt-6 text-4xl font-semibold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl">
             Hi, I&apos;m {siteConfig.name.split(" ")[0]}.
             <br />
-            I build <span className="text-gradient">softwares</span> that ship.
+            I build <span className="text-gradient">software</span> that ship.
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-lg text-muted md:mx-0">{siteConfig.tagline}</p>
